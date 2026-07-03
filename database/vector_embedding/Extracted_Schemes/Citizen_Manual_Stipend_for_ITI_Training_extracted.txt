@@ -1,0 +1,22 @@
+**Scheme Name:** Stipend for ITI Training
+**Department:** Industries & Commerce Department
+**Target Demographic:** Not Specified
+**Financial Benefits:**
+- Not Specified
+**Core Eligibility Rules:**
+- Domicile of Tripura.
+- Pursuing ITI Course from any Govt. ITI institute in Tripura.
+- Not availing any benefit from any other stipend/scholarship Scheme.
+**Exceptions & Ineligibility:**
+- Not Specified
+**Required Documents:**
+- Ration Card (RC) number
+- Photograph (JPG format)
+- Bank Account Information (Account Number, Bank Name, IFSC Code)
+- NCVT MIS Registration No
+- Tripura ITI List
+- Name of the Course
+- Hosteller or not
+- Father/Guardian's Name
+- Date of Admission
+- Date of Commencement of the Course

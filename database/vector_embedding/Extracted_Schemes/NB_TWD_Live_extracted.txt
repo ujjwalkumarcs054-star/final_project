@@ -1,0 +1,19 @@
+**Scheme Name:** Financial Assistance to poor ST parent under Nucleus Budget Scheme
+**Department:** Tribal Welfare Department
+**Target Demographic:** Scheduled Tribe (ST) parents
+**Financial Benefits:**
+- Not Specified
+**Core Eligibility Rules:**
+- Applicant must be a poor ST parent
+- Applicant must have a 12-digit Ration Card number
+- Applicant must have a bank account with IFS Code
+**Exceptions & Ineligibility:**
+- Applicant must not be an Above Poverty Line (APL) category parent (income certificate required for APL category parents)
+- Applicant must not be a non-ST parent
+**Required Documents:**
+- Income certificate (for APL category parents)
+- Medical history (Dr. Prescription/medicine bills) or referral to outside State of Tripura for better treatment
+- ST certificate (optional)
+- Bank account number and IFS Code
+- Photograph (image file, 2 MB, jpg/jpeg)
+- Other documents (PDF, 2 MB)

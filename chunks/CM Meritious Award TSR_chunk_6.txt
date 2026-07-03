@@ -1,0 +1,1 @@
+Click N.B: After Clicking Fetch previous Application Button if system shows Previous Application Not Found then go for Fresh Enrolment (Click on Search).

@@ -1,0 +1,1 @@
+As BMS is ration card based system, System will capture the RC no. and map beneficiary with RC member ID. No need to upload document.

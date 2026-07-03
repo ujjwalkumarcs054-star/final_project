@@ -1,0 +1,11 @@
+**Scheme Name:** Apprenticeship training for pass out Engineering (Degree / Diploma) candidates of Civil OR Mechanical OR Electrical Engineering
+**Department:** PWD (R&B)
+**Target Demographic:** Pass out Engineering (Degree / Diploma) candidates of Civil, Mechanical, or Electrical Engineering
+**Financial Benefits:** Not Specified
+**Core Eligibility Rules:**
+- Must be a pass out Engineering (Degree / Diploma) candidate of Civil, Mechanical, or Electrical Engineering
+**Exceptions & Ineligibility:** Not Specified
+**Required Documents:** 
+- Mobile number
+- Email ID
+- Aadhaar linkages (implied by OTP verification)

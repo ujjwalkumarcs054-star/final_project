@@ -1,0 +1,1 @@
+System will search the Ration Card database and display the list of family members found in the given Ration Card. The applicant needs to select his/her name from the list of members. If name is found then ‘Select’ the name which will display personal details and address details fetched from Ration Card database. Clicking on Save, below shown page will appear.

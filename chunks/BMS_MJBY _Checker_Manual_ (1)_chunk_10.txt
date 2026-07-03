@@ -1,0 +1,1 @@
+Enter that OTP and click on Submit. It will redirect the page to the BMS platform and the eSigned PDF with beneficiary list will be displayed. Approver can download the PDF.

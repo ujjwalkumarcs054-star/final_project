@@ -1,0 +1,1 @@
+3. First time user needs to be register by clicking “Register here” link. 4. After registration, again go to Citizen login and provide mobile no. / email id. An OTP will be received. Enter the OTP will and Submit. 5. Under “Others” tab, the scheme will be listed. Click on enroll, fill-up the online form and submit.

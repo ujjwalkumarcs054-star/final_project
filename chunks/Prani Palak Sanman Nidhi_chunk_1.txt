@@ -1,0 +1,1 @@
+Mukhyaman Supporting Document: 1. As BMS is ration card-based system, onlySystem will capture the RC no. and map beneficiary with RC member ID.

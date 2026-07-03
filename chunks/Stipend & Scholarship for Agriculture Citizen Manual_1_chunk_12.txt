@@ -1,0 +1,1 @@
+Email ID 3. Mobile Number Now entering received OTP on registered Mobile Number the Student will register. And then in Home Page they will have to Login either through his Mobile Number or Email ID. They will have to enter the OTP received in registered Mobile No.

@@ -1,0 +1,14 @@
+**Scheme Name:** Boarding House Stipend to ST boarders of Govt. Hostel
+**Department:** Tribal Welfare
+**Target Demographic:** Scheduled Tribe (ST) students
+**Financial Benefits:**
+- Rs. 65 per day of presence
+- Quarterly instalment payment
+- Payment calculation: No. of days present in a quarter X Rs. 65
+**Core Eligibility Rules:**
+- Residing in Govt. boarding house
+- Studying in Class I to Class XII
+**Exceptions & Ineligibility:**
+- Not specified
+**Required Documents:**
+- ST Certificate (to be fetched from e-District / DigiLocker; if not available, may be uploaded)

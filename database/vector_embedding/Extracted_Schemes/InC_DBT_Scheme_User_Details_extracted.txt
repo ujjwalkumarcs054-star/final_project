@@ -1,0 +1,21 @@
+**Scheme Name:** Stipend for ITI Trainees
+**Department:** Department of Industries & Commerce, Government of Tripura
+**Target Demographic:** ITI trainees pursuing courses from government ITI institutes in Tripura
+**Financial Benefits:**
+- Hosteller: Rs. 240 per month
+- Non-hosteller: Rs. 100 per month
+**Frequency:** Quarterly
+**Core Eligibility Rules:**
+- Pursuing ITI course from any government ITI institute in Tripura
+- Not availing any benefit from any other stipend/scholarship schemes
+**Exceptions & Ineligibility:**
+- Not specified
+**Required Documents:**
+- Declaration certifying that the applicant is not availing benefit from other schemes
+- Aadhaar card
+- Ration card
+- Bank account details
+- NCVT MIS Registration Number
+- Name of the institute
+- Name of the course
+- Whether hosteller or not

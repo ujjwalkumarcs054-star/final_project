@@ -1,0 +1,1 @@
+First time user shall click on “New User? Register” button to get registered on BMS portal. Mukhya Mantri Sports Development Scheme Page | 4 Enter full name, email id and mobile no. and click on Next.

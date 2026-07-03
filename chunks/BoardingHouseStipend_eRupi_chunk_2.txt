@@ -1,0 +1,1 @@
+of days present in a quarter X Rs. 65 No. of days present will be fetched from Bio-metric attendance system based on attendance ID through API. Assisted Mode Application Form: Sl.

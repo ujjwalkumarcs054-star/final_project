@@ -1,0 +1,1 @@
+Workflow issued by Dept.: i) Maker: Student or SDWO ii) Checker: DWO iii) Approver: TW Department Supporting Documents: 1. As BMS is ration card based system, only (i)(c) clause above may be considered. System will capture the RC no. and map beneficiary with RC member ID. No need to upload document.

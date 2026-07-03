@@ -1,0 +1,20 @@
+**Scheme Name:** Pre-Matric Scholarship to ST Students
+**Department:** Welfare Department of Tripura
+**Target Demographic:** Students belonging to the Scheduled Tribe (ST) community
+**Financial Benefits:** Not Specified
+**Core Eligibility Rules:**
+- Domicile of Tripura
+- Belongs to ST community
+- Regular student studying in class VI, VII, or VIII
+- Family income bar of Rs. 2.5 lakh per annum for students studying in private schools
+**Exceptions & Ineligibility:**
+- Students not belonging to the ST community
+- Students not studying in class VI, VII, or VIII
+- Students studying in private schools with family income above Rs. 2.5 lakh per annum
+- Not specified for other exceptions or ineligibility
+**Required Documents:**
+- Ration Card Number (RC no.)
+- Last examination Passing Marksheet or Progress report of last passed class (pdf format)
+- Income certificate (pdf format) for private school students
+- ST Certificate (pdf format)
+- Photograph (image format, i.e., jpg/jpeg/png)

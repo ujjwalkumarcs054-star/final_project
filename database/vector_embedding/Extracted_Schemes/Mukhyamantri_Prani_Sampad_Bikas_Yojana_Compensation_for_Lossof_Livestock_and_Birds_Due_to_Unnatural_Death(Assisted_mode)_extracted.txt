@@ -1,0 +1,19 @@
+**Scheme Name:** Mukhyamantri Prani Sampad Bikaas Yojjanaa
+**Department:** Department of Animal Husbandry and Veterinary Services, Government of Tripura
+**Target Demographic:** Class A above poverty line (APL) ration card holders
+**Financial Benefits:** Not Specified
+**Core Eligibility Rules:**
+- Beneficiary must be a Class A above poverty line (APL) ration card holder
+- Beneficiary must have a 12-digit ration card number
+- Beneficiary must have a bank account with IFS Code
+**Exceptions & Ineligibility:**
+- Not specified
+- Beneficiaries with ration cards below poverty line (BPL) are not eligible
+- Beneficiaries without a 12-digit ration card number are not eligible
+- Beneficiaries without a bank account with IFS Code are not eligible
+**Required Documents:**
+- Ration Card
+- Photographs of dead livestock and birds
+- PPRRII Body recommendation/Beneficiary list
+- Certification from local Veterinary Officers
+- Bank account details (account number and IFS Code)

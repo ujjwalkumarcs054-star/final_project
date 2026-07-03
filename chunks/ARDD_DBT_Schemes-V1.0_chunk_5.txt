@@ -1,0 +1,1 @@
+19) 21 Course Name (BVSc & AH (fixed)) 22. Rank in TBJEE 23 Year of Passing TBJEE 24 Date of Admission 25 Studying in Year (1st / 2nd / 3rd /4th /5th) 26 Date of commencement of the Course / Internship Programme 27 Expected date of completion of the Course / Internship Programme Renewal (every month) Sl.No. Field Sl.No.

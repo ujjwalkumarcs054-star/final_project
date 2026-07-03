@@ -1,0 +1,19 @@
+**Scheme Name:** One-time Financial Support for ST students (Regular)
+**Department:** Tribal Welfare Department
+**Target Demographic:** Scheduled Tribe (ST) students
+**Financial Benefits:** Not Specified
+**Core Eligibility Rules:**
+- Student must be a regular ST student
+- Must have a valid ration card
+**Exceptions & Ineligibility:**
+- Not specified
+**Required Documents:**
+- Ration card (RC No.)
+- Marksheet of class X
+- Marksheet of Class XII
+- Photograph (Jpg format)
+- Marksheet of Class X/ Diploma
+- NSP ID (to be filled through NSP portal)
+- Course Name
+- Institute Name
+- Course year

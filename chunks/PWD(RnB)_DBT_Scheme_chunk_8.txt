@@ -1,0 +1,1 @@
+Father’s name 4. Mother’s name 5. Gender 6. Social Category 7. Date of birth 8. District 9. Sub-division 10. Block/MC 11. GP/Ward/VC 12. PIN 13. Bank Account number 14. Name as per Bank Passbook 15. Bank Name 16. IFS Code 17. Photograph SCHEME SPECIFIC 18. Qualification: Degree/ Diploma 19.

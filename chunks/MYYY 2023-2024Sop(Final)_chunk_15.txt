@@ -1,0 +1,1 @@
+iii. IFS Code iv. Account Holder Name c) Scheme Specific Information : The following scheme specific information will be collected: i. College/Institute/University Name ii. Studying in Year (during a specified academic year) iii. Upload last year’s marksheet iv. Invoice No. v. Invoice Date vi. Amount before Tax vii. GST Amount viii. Total Invoice Amount ix. Phone IMEI No.

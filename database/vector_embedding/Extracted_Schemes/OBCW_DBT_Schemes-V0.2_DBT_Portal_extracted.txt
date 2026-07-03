@@ -1,0 +1,88 @@
+**Scheme Name:** Financial Assistance to poor OBC patient under Nucleus Budget Scheme
+**Department:** OBC Welfare Department
+**Target Demographic:** OBC community, BPL category
+**Financial Benefits:**
+- Financial assistance from Rs. 1500 to Rs. 15000
+- Sanctioning Authority Sanctioning Power (Rs.):
+  - SDM: 1500
+  - DM & Collector: 2000
+  - Director: 6000
+  - Secretary: 9000
+  - Minister: 15000
+**Core Eligibility Rules:**
+- Belongs to OBC community
+- Belongs to BPL category
+- Income max. limit Rs. 1.20 lakh per annum
+- Not covered under Ayushman Bharat Scheme
+**Exceptions & Ineligibility:**
+- Not specified
+**Required Documents:**
+- OBC certificate
+- Income certificate
+- Medical history (prescription from Govt. hospital, medicine bills, diagnostic bills etc.)
+- Declaration certifying that the applicant is not covered under Ayushman Bharat scheme
+
+**Scheme Name:** One-time financial support for economically weaker meritorious OBC student
+**Department:** OBC Welfare Department
+**Target Demographic:** OBC community, economically weaker meritorious students
+**Financial Benefits:**
+- Rs. 50,000/- in 1st year
+- Rs. 50,000/- in 2nd year
+**Core Eligibility Rules:**
+- Belongs to OBC community
+- Income not more than Rs. 2.50 lakh per annum
+- Secured at least 50% marks in class X and XII (only X for Diploma)
+- Studying in 1st year in any professional course
+**Exceptions & Ineligibility:**
+- Not specified
+**Required Documents:**
+- Income certificate
+- OBC certificate
+- Marksheet of Class X
+- Marksheet of Class XII (other than Diploma courses)
+- Marksheet of Degree (in case of Pursuing master course)
+- Bonafede certificate from current institute
+
+**Scheme Name:** Dr. B.R Ambedkar Gold Medal Award for OBC
+**Department:** OBC Welfare Department
+**Target Demographic:** OBC community
+**Financial Benefits:**
+- Merit Award of Rs. 25,000/-
+- Gold Medal
+**Core Eligibility Rules:**
+- Belongs to OBC community
+- Secured 1st to 10th position in Madhyamik or H.S. (+2) under TBSE
+**Exceptions & Ineligibility:**
+- Not specified
+**Required Documents:**
+- OBC certificate
+- Marksheet of X or XII board examination
+- Merit list published by the TBSE
+
+**Scheme Name:** Dr. B.R Ambedkar Merit Award for OBC
+**Department:** OBC Welfare Department
+**Target Demographic:** OBC community
+**Financial Benefits:**
+- Merit Award of Rs. 1,500/-
+**Core Eligibility Rules:**
+- Belongs to OBC community
+- Secured at least 60% marks in Madhyamik or H.S. (+2) from any School in Tripura
+**Exceptions & Ineligibility:**
+- Not specified
+**Required Documents:**
+- OBC certificate
+- Marksheet of X or XII board examination
+
+**Scheme Name:** Vidya Sagar Socio Culture Award
+**Department:** OBC Welfare Department
+**Target Demographic:** OBC community, eminent personalities
+**Financial Benefits:**
+- Award money Rs. 10,000/-
+**Core Eligibility Rules:**
+- Belongs to OBC community
+- Eminent Personalities who contribute substantially towards development of Socio-Cultural Section, Literature, folk, Sport etc.
+**Exceptions & Ineligibility:**
+- Not specified
+**Required Documents:**
+- OBC certificate
+- Brief description of the profile and contribution to society
