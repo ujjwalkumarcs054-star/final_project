@@ -15,6 +15,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.web.reactive.function.client.WebClient;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
@@ -34,14 +35,29 @@ public class ChatServiceImpl implements ChatService {
                 .orElseGet(() -> createDefaultUser(userEmail));
 
         String answer;
+        String contextScheme = null;
         try {
+            // Build the body dynamically so previous_scheme is only
+            // included when actually present, matching what the
+            // Python RAG service expects.
+            Map<String, Object> ragRequestBody = new HashMap<>();
+            ragRequestBody.put("question", request.getQuestion());
+            if (request.getPreviousScheme() != null) {
+                ragRequestBody.put("previous_scheme", request.getPreviousScheme());
+            }
+
             Map<?,?> ragResponse = webClientBuilder.build()
                     .post().uri(ragServiceUrl + "/chat")
-                    .bodyValue(Map.of("question", request.getQuestion()))
+                    .bodyValue(ragRequestBody)
                     .retrieve().bodyToMono(Map.class).block();
+
             answer = ragResponse != null
                     ? (String) ragResponse.get("answer")
                     : "Sorry, I could not get an answer right now.";
+
+            contextScheme = ragResponse != null
+                    ? (String) ragResponse.get("context_scheme")
+                    : null;
         } catch (Exception e) {
             throw new ServiceException("Could not reach AI service. Please try again later.");
         }
@@ -53,6 +69,7 @@ public class ChatServiceImpl implements ChatService {
                 .question(request.getQuestion()).answer(answer)
                 .timestamp(LocalDateTime.now().format(
                         DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss")))
+                .contextScheme(contextScheme)
                 .build();
     }
 
@@ -68,14 +85,11 @@ public class ChatServiceImpl implements ChatService {
                         .build()).collect(Collectors.toList());
     }
 
-    /**
-     * Creates a default user for anonymous access
-     */
     private User createDefaultUser(String userEmail) {
         User newUser = User.builder()
                 .email(userEmail)
                 .name(userEmail.equals("anonymous") ? "Guest User" : userEmail)
-                .password("N/A") // Not used for anonymous access
+                .password("N/A")
                 .role(User.Role.USER)
                 .build();
         return userRepository.save(newUser);

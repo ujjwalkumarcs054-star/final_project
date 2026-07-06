@@ -91,6 +91,14 @@ export default function ChatBot() {
   const [loading, setLoading] = useState(false);
   const [showDBT, setShowDBT] = useState(false);
   const [dbtId, setDbtId] = useState("");
+
+  // Tracks the scheme discussed in the previous turn, so vague
+  // follow-ups ("what documents are needed for it") can be resolved
+  // by the backend instead of triggering a fresh, unscoped search.
+  // Sent back to the backend as `previous_scheme` on every request,
+  // and updated from `context_scheme` in every response.
+  const [previousScheme, setPreviousScheme] = useState(null);
+
   const bottomRef = useRef(null);
   const inputRef = useRef(null);
 
@@ -114,7 +122,11 @@ export default function ChatBot() {
           "Content-Type": "application/json",
           "Authorization": `Bearer dbt-user` // Simple auth for demo
         },
-        body: JSON.stringify({ question })
+        // Java backend (Spring) DTOs use camelCase field names.
+        body: JSON.stringify({
+          question,
+          previousScheme: previousScheme
+        })
       });
 
       if (!response.ok) {
@@ -124,22 +136,37 @@ export default function ChatBot() {
       const data = await response.json();
       setLoading(false);
       setTyping(false);
+
+      // Remember the scheme this answer was about, so the next
+      // vague follow-up question can be scoped to it.
+      if (data.contextScheme) {
+        setPreviousScheme(data.contextScheme);
+      }
+
       return data.answer || "I couldn't generate a response. Please try again.";
     } catch (error) {
       console.error("Error calling backend:", error);
       setLoading(false);
       setTyping(false);
-      
+
       // Fallback to RAG service if backend is down
       try {
         const ragResponse = await fetch("http://localhost:8000/chat", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ question })
+          body: JSON.stringify({
+            question,
+            previous_scheme: previousScheme
+          })
         });
 
         if (ragResponse.ok) {
           const ragData = await ragResponse.json();
+
+          if (ragData.context_scheme) {
+            setPreviousScheme(ragData.context_scheme);
+          }
+
           return ragData.answer || "I couldn't find relevant information.";
         }
       } catch (e) {
@@ -167,10 +194,19 @@ export default function ChatBot() {
     setShowDBT(false);
   };
 
+  // Quick chips represent a brand-new topic, not a follow-up to
+  // whatever was discussed before — so clear any remembered scheme
+  // to avoid it leaking into an unrelated search.
+  const handleQuickChip = (query) => {
+    setPreviousScheme(null);
+    pushUserAndReply(query);
+  };
+
   const handleDBT = () => {
     if (!dbtId.trim()) return;
     const id = dbtId.trim().toUpperCase();
     const query = `Check DBT status for ID: ${id}`;
+    setPreviousScheme(null);
     setMessages((p) => [...p, { sender: "user", text: query }]);
     pushUserAndReply(query);
     setDbtId("");
@@ -246,7 +282,7 @@ export default function ChatBot() {
                   {QUICK_CHIPS.map((chip) => (
                     <button
                       key={chip.label}
-                      onClick={() => pushUserAndReply(chip.query)}
+                      onClick={() => handleQuickChip(chip.query)}
                       disabled={loading}
                       className="text-xs px-3 py-1.5 rounded-full border border-slate-300 bg-white text-slate-600 hover:border-blue-400 hover:text-blue-600 hover:bg-blue-50 transition-all disabled:opacity-50"
                     >
